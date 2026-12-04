@@ -2,7 +2,7 @@
 Tags: followed posts, related posts, where did they go from here
 Contributors: Ajay, webberzone
 Donate link: https://wzn.io/donate-wz
-Stable tag: 3.4.4
+Stable tag: 3.4.5
 Requires at least: 6.6
 Requires PHP: 7.4
 Tested up to: 7.1
