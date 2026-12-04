@@ -1,22 +1,140 @@
 msgid ""
 msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en_US\n"
+"Language-Team: Ajay D'Souza\n"
+"Last-Translator: Ajay D'Souza\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2026-12-04T18:58:44+00:00\n"
+"POT-Creation-Date: 2023-09-29 10:49+0100\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "Project-Id-Version: WebberZone Followed Posts\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/where-did-they-go-from-here\n"
-"Last-Translator: Ajay D'Souza\n"
-"Language-Team: Ajay D'Souza\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2023-09-29 10:49+0100\n"
-"PO-Revision-Date: \n"
-"Language: en_US\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Poedit-KeywordsList: __;_e;esc_html_e;esc_html_x:1,2c;esc_html__;esc_attr_e;esc_attr_x:1,2c;esc_attr__;_ex:1,2c;_nx:4c,1,2;_nx_noop:4c,1,2;_x:1,2c;_n:1,2;_n_noop:1,2;__ngettext:1,2;__ngettext_noop:1,2;_c,_nc:4c,1,2\n"
-"X-Poedit-Basepath: ..\n"
 "X-Generator: Poedit 3.3.1\n"
-"X-Poedit-SourceCharset: UTF-8\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-KeywordsList: __;_e;esc_html_e;esc_html_x:1,2c;esc_html__;esc_attr_e;esc_attr_x:1,2c;esc_attr__;_ex:1,2c;_nx:4c,1,2;_nx_noop:4c,1,2;_x:1,2c;_n:1,2;_n_noop:1,2;__ngettext:1,2;__ngettext_noop:1,2;_c,_nc:4c,1,2\n"
 "X-Poedit-SearchPath-0: .\n"
 "X-Poedit-SearchPathExcluded-0: vendor\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+
+#. Plugin Name of the plugin
+#: where-did-they-go-from-here.php:14
+#: includes/admin/class-admin.php:215
+#: includes/admin/class-metabox.php:79
+#: includes/frontend/class-widget.php:26
+msgid "WebberZone Followed Posts"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: where-did-they-go-from-here.php:15
+msgid "https://webberzone.com/plugins/webberzone-followed-posts/"
+msgstr ""
+
+#. Description of the plugin
+#: where-did-they-go-from-here.php:16
+msgid "Effortlessly showcase the posts that users follow on your WordPress site."
+msgstr ""
+
+#. Author of the plugin
+#: where-did-they-go-from-here.php:18
+msgid "Ajay D'Souza"
+msgstr ""
+
+#. Author URI of the plugin
+#: where-did-they-go-from-here.php:19
+msgid "https://webberzone.com"
+msgstr ""
+
+#. translators: 1: Plugin name, 2: Contextual Related Posts link, 3: Top 10 link, 4: Learn more link.
+#: includes/admin/class-admin-notices.php:72
+#, php-format
+msgid "%1$s has reached its final release and will no longer receive updates. Your site is unaffected, but for actively supported content recommendations, consider %2$s or %3$s. %4$s"
+msgstr ""
+
+#: includes/admin/class-admin-notices.php:74
+#: includes/admin/sidebar.php:57
+msgid "Contextual Related Posts"
+msgstr ""
+
+#: includes/admin/class-admin-notices.php:75
+#: includes/admin/sidebar.php:58
+msgid "Top 10"
+msgstr ""
+
+#: includes/admin/class-admin-notices.php:76
+msgid "Learn more"
+msgstr ""
+
+#. translators: 1: Plugin name, 2: Opening anchor tag, 3: Closing anchor tag
+#: includes/admin/class-admin-notices.php:100
+#, php-format
+msgid "%1$s: Caching is disabled. %2$sEnable caching%3$s for better performance."
+msgstr ""
+
+#. translators: 1: Plugin name, 2: Opening anchor tag, 3: Closing anchor tag
+#: includes/admin/class-admin-notices.php:131
+#, php-format
+msgid "%1$s: Tracking is disabled for all users. No tracking data will be collected. %2$sReview tracking settings%3$s."
+msgstr ""
+
+#: includes/admin/class-admin.php:186
+#: includes/admin/class-settings.php:1066
+#: includes/admin/class-settings.php:1314
+#: includes/admin/class-tools-page.php:85
+#: includes/admin/class-tools-page.php:141
+#: includes/admin/class-tools-page.php:144
+msgid "Clear cache"
+msgstr ""
+
+#: includes/admin/class-admin.php:187
+#: includes/admin/class-settings.php:1067
+#: includes/admin/class-tools-page.php:86
+msgid "Clearing cache"
+msgstr ""
+
+#: includes/admin/class-admin.php:213
+msgid "Followed Posts quick links"
+msgstr ""
+
+#: includes/admin/class-admin.php:214
+msgid "Followed Posts admin shortcuts"
+msgstr ""
+
+#: includes/admin/class-admin.php:216
+msgid "Track and display followed posts on your site."
+msgstr ""
+
+#: includes/admin/class-admin.php:217
+msgid "Jump to your most-used tools, manage content faster, and explore more WebberZone plugins."
+msgstr ""
+
+#: includes/admin/class-admin.php:221
+#: includes/admin/class-settings.php:919
+msgid "Settings"
+msgstr ""
+
+#: includes/admin/class-admin.php:227
+msgid "Tools"
+msgstr ""
+
+#: includes/admin/class-admin.php:233
+msgid "WebberZone Plugins"
+msgstr ""
+
+#: includes/admin/class-admin.php:269
+msgid "Support the development - Send us a donation today."
+msgstr ""
+
+#: includes/admin/class-admin.php:287
+msgid "You do not have permission to clear the cache."
+msgstr ""
+
+#. translators: %d: Number of cache entries deleted.
+#: includes/admin/class-admin.php:298
+#, php-format
+msgid "Cache cleared successfully! %d entries deleted."
+msgstr ""
 
 #: includes/admin/class-columns.php:49
 #: includes/admin/class-settings.php:245
@@ -29,12 +147,28 @@ msgstr ""
 msgid "None"
 msgstr ""
 
-#. Plugin Name of the plugin
-#: where-did-they-go-from-here.php
-#: includes/admin/class-admin.php:215
-#: includes/admin/class-metabox.php:79
-#: includes/frontend/class-widget.php:26
-msgid "WebberZone Followed Posts"
+#: includes/admin/class-dashboard-widgets.php:52
+msgid "WebberZone Followed Posts - Top Tracked"
+msgstr ""
+
+#: includes/admin/class-dashboard-widgets.php:84
+msgid "No tracked posts found yet."
+msgstr ""
+
+#: includes/admin/class-dashboard-widgets.php:91
+msgid "(no title)"
+msgstr ""
+
+#. translators: %d: Number of source posts where this destination is tracked.
+#: includes/admin/class-dashboard-widgets.php:111
+#, php-format
+msgid "%d source post"
+msgid_plural "%d source posts"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/admin/class-dashboard-widgets.php:135
+msgid "Number of posts to display:"
 msgstr ""
 
 #: includes/admin/class-metabox.php:108
@@ -49,79 +183,111 @@ msgstr ""
 msgid "Followed posts:"
 msgstr ""
 
-#: includes/admin/class-tools-page.php:59
-#: includes/admin/class-tools-page.php:112
-msgid "WebberZone Followed Posts Tools"
+#: includes/admin/class-settings-wizard.php:145
+msgid "Welcome to WebberZone Followed Posts! Would you like to run the setup wizard to configure the plugin?"
 msgstr ""
 
-#: includes/admin/class-tools-page.php:104
-msgid "Settings have been imported successfully"
+#: includes/admin/class-settings-wizard.php:149
+msgid "Run Setup Wizard"
 msgstr ""
 
-#: includes/admin/class-admin.php:186
-#: includes/admin/class-settings.php:1066
-#: includes/admin/class-settings.php:1314
-#: includes/admin/class-tools-page.php:85
-#: includes/admin/class-tools-page.php:141
-#: includes/admin/class-tools-page.php:144
-msgid "Clear cache"
+#: includes/admin/class-settings-wizard.php:152
+msgid "Dismiss"
 msgstr ""
 
-#: includes/admin/class-tools-page.php:147
-msgid "Clear the Followed Posts cache. This will also be cleared automatically when you save the settings page."
+#: includes/admin/class-settings-wizard.php:203
+msgid "Welcome to WebberZone Followed Posts"
 msgstr ""
 
-#: includes/admin/class-tools-page.php:157
-msgid "Export the plugin settings for this site as a .json file. This allows you to easily import the configuration into another site."
+#: includes/admin/class-settings-wizard.php:204
+msgid "This wizard will help you configure the essential settings to get followed posts working on your site."
 msgstr ""
 
-#: includes/admin/class-tools-page.php:161
-msgid "Export Settings"
+#: includes/admin/class-settings-wizard.php:208
+msgid "Tracking"
 msgstr ""
 
-#: includes/admin/class-tools-page.php:173
-msgid "Import the plugin settings from a .json file. This file can be obtained by exporting the settings on this or another site using the form above. Please ensure that this file has not been edited, as importing an incorrect file can break your installation!"
+#: includes/admin/class-settings-wizard.php:209
+msgid "Configure how followed posts are tracked and which users should be tracked."
 msgstr ""
 
-#: includes/admin/class-tools-page.php:179
-msgid "Import Settings"
+#: includes/admin/class-settings-wizard.php:213
+msgid "Display"
 msgstr ""
 
-#: includes/admin/class-tools-page.php:300
-msgid "Please upload a valid .json file"
+#: includes/admin/class-settings-wizard.php:214
+msgid "Choose how the followed posts list should look and what information to show."
 msgstr ""
 
-#: includes/admin/class-tools-page.php:307
-msgid "Please upload a file to import"
+#: includes/admin/class-settings-wizard.php:218
+msgid "Exclusions"
 msgstr ""
 
-#. translators: 1: Support link.
-#: includes/admin/class-tools-page.php:707
+#: includes/admin/class-settings-wizard.php:219
+msgid "Exclude specific post types, posts, or categories from the followed posts list."
+msgstr ""
+
+#: includes/admin/class-settings-wizard.php:257
+#: includes/admin/class-settings-wizard.php:259
+msgid "Followed Posts Setup Wizard"
+msgstr ""
+
+#: includes/admin/class-settings-wizard.php:258
+msgid "Setup Wizard"
+msgstr ""
+
+#: includes/admin/class-settings-wizard.php:260
+msgid "Next Step"
+msgstr ""
+
+#: includes/admin/class-settings-wizard.php:261
+msgid "Previous Step"
+msgstr ""
+
+#: includes/admin/class-settings-wizard.php:262
+msgid "Finish Setup"
+msgstr ""
+
+#: includes/admin/class-settings-wizard.php:263
+msgid "Skip Wizard"
+msgstr ""
+
+#. translators: %1$d: current step number, %2$d: total steps
+#: includes/admin/class-settings-wizard.php:265
 #, php-format
-msgid "For more information or how to get support visit the <a href=\"%1$s\">WebberZone support site</a>."
+msgid "Step %1$d of %2$d"
 msgstr ""
 
-#. translators: 1: Forum link.
-#: includes/admin/class-tools-page.php:709
-#, php-format
-msgid "Support queries should be posted in the <a href=\"%1$s\">WordPress.org support forums</a>."
+#: includes/admin/class-settings-wizard.php:266
+msgid "Setup Complete!"
 msgstr ""
 
-#. translators: 1: Github Issues link, 2: Github page.
-#: includes/admin/class-settings.php:961
-#: includes/admin/class-tools-page.php:712
-#, php-format
-msgid "<a href=\"%1$s\">Post an issue</a> on <a href=\"%2$s\">GitHub</a> (bug reports only)."
+#: includes/admin/class-settings-wizard.php:267
+msgid "Your Followed Posts plugin has been configured successfully."
 msgstr ""
 
-#: includes/admin/class-settings.php:261
-#: includes/admin/class-settings.php:985
-#: includes/admin/class-tools-page.php:721
-msgid "General"
+#: includes/admin/class-settings-wizard.php:268
+#: includes/admin/class-settings-wizard.php:301
+msgid "Go to Settings"
 msgstr ""
 
-#: includes/admin/class-tools-page.php:723
-msgid "This screen provides some tools that help maintain certain features of Followed Posts."
+#: includes/admin/class-settings-wizard.php:304
+msgid "Go to Tools"
+msgstr ""
+
+#: includes/admin/class-settings-wizard.php:307
+msgid "View Site"
+msgstr ""
+
+#: includes/admin/class-settings.php:171
+#: includes/admin/class-settings.php:173
+#: includes/admin/class-settings.php:174
+msgid "Start Setup Wizard"
+msgstr ""
+
+#: includes/admin/class-settings.php:212
+#: includes/admin/class-settings.php:244
+msgid "WebberZone Followed Posts Settings"
 msgstr ""
 
 #: includes/admin/class-settings.php:213
@@ -148,9 +314,10 @@ msgstr ""
 msgid "Modified from default setting"
 msgstr ""
 
-#: includes/admin/class-settings.php:212
-#: includes/admin/class-settings.php:244
-msgid "WebberZone Followed Posts Settings"
+#: includes/admin/class-settings.php:261
+#: includes/admin/class-settings.php:985
+#: includes/admin/class-tools-page.php:721
+msgid "General"
 msgstr ""
 
 #: includes/admin/class-settings.php:262
@@ -247,6 +414,30 @@ msgstr ""
 
 #: includes/admin/class-settings.php:421
 msgid "Uncheck to stop tracking logged in users. Only logged out visitors will be tracked if this is disabled. Unchecking this will override the above setting."
+msgstr ""
+
+#: includes/admin/class-settings.php:427
+msgid "Tracker type"
+msgstr ""
+
+#: includes/admin/class-settings.php:428
+msgid "Choose the method used to track user navigation. REST API is recommended for better performance."
+msgstr ""
+
+#: includes/admin/class-settings.php:432
+msgid "REST API based (recommended)"
+msgstr ""
+
+#: includes/admin/class-settings.php:433
+msgid "Ajax based"
+msgstr ""
+
+#: includes/admin/class-settings.php:438
+msgid "Debug mode"
+msgstr ""
+
+#: includes/admin/class-settings.php:439
+msgid "Enable debug mode to log tracker responses to the browser console."
 msgstr ""
 
 #: includes/admin/class-settings.php:445
@@ -568,17 +759,24 @@ msgstr ""
 msgid "Text only"
 msgstr ""
 
+#: includes/admin/class-settings.php:883
+msgid "A clean text-only list style without thumbnails."
+msgstr ""
+
+#: includes/admin/class-settings.php:887
+msgid "Left thumbnails"
+msgstr ""
+
+#: includes/admin/class-settings.php:888
+msgid "Thumbnails displayed on the left with post details on the right."
+msgstr ""
+
 #: includes/admin/class-settings.php:892
 msgid "Grid thumbnails"
 msgstr ""
 
 #: includes/admin/class-settings.php:893
 msgid "Enabling this option will turn on the thumbnails and force their width and height. It will also turn off the display of the author, excerpt and date if already enabled. Disabling this option will not revert any settings."
-msgstr ""
-
-#: includes/admin/class-admin.php:221
-#: includes/admin/class-settings.php:919
-msgid "Settings"
 msgstr ""
 
 #: includes/admin/class-settings.php:938
@@ -604,6 +802,13 @@ msgstr ""
 #: includes/admin/class-settings.php:958
 #, php-format
 msgid "Support queries should be posted in the <a href=\"%s\">WordPress.org support forums</a>."
+msgstr ""
+
+#. translators: 1: Github Issues link, 2: Github page.
+#: includes/admin/class-settings.php:961
+#: includes/admin/class-tools-page.php:712
+#, php-format
+msgid "<a href=\"%1$s\">Post an issue</a> on <a href=\"%2$s\">GitHub</a> (bug reports only)."
 msgstr ""
 
 #: includes/admin/class-settings.php:987
@@ -636,12 +841,192 @@ msgstr ""
 msgid "Thank you for using %1$sWebberZone Followed Posts%2$s! Please %3$srate us%2$s on %3$sWordPress.org%2$s"
 msgstr ""
 
+#: includes/admin/class-settings.php:1137
+msgctxt "tag delimiter"
+msgid ","
+msgstr ""
+
+#: includes/admin/class-tools-page.php:59
+#: includes/admin/class-tools-page.php:112
+msgid "WebberZone Followed Posts Tools"
+msgstr ""
+
+#: includes/admin/class-tools-page.php:60
+msgid "Followed Posts Tools"
+msgstr ""
+
+#: includes/admin/class-tools-page.php:104
+msgid "Settings have been imported successfully"
+msgstr ""
+
+#: includes/admin/class-tools-page.php:123
+msgid "Export tracking data"
+msgstr ""
+
+#: includes/admin/class-tools-page.php:126
+msgid "Download the followed posts data for this site as a .csv file. This plugin is retired, so export anything you want to keep before you remove it."
+msgstr ""
+
+#: includes/admin/class-tools-page.php:129
+msgid "One row for every source post and followed post pair, in the order they were tracked. This is the complete data set."
+msgstr ""
+
+#: includes/admin/class-tools-page.php:133
+msgid "Export CSV"
+msgstr ""
+
+#: includes/admin/class-tools-page.php:147
+msgid "Clear the Followed Posts cache. This will also be cleared automatically when you save the settings page."
+msgstr ""
+
+#: includes/admin/class-tools-page.php:154
+msgid "Export settings"
+msgstr ""
+
+#: includes/admin/class-tools-page.php:157
+msgid "Export the plugin settings for this site as a .json file. This allows you to easily import the configuration into another site."
+msgstr ""
+
+#: includes/admin/class-tools-page.php:161
+msgid "Export Settings"
+msgstr ""
+
+#: includes/admin/class-tools-page.php:170
+msgid "Import settings"
+msgstr ""
+
+#: includes/admin/class-tools-page.php:173
+msgid "Import the plugin settings from a .json file. This file can be obtained by exporting the settings on this or another site using the form above. Please ensure that this file has not been edited, as importing an incorrect file can break your installation!"
+msgstr ""
+
+#: includes/admin/class-tools-page.php:179
+msgid "Import Settings"
+msgstr ""
+
+#: includes/admin/class-tools-page.php:188
+msgid "Danger zone"
+msgstr ""
+
+#: includes/admin/class-tools-page.php:192
+msgid "Tracking, cache, settings and widget data apply to the current site only. Dismissed admin notices are user-level flags shared across the network."
+msgstr ""
+
+#: includes/admin/class-tools-page.php:196
+#: includes/admin/class-tools-page.php:203
+msgid "Delete tracking data"
+msgstr ""
+
+#: includes/admin/class-tools-page.php:199
+msgid "Deletes every followed posts record and the cached output built from it. Your settings are kept and the plugin carries on tracking from scratch."
+msgstr ""
+
+#: includes/admin/class-tools-page.php:203
+msgid "This permanently deletes all followed posts data on this site. Continue?"
+msgstr ""
+
+#: includes/admin/class-tools-page.php:210
+msgid "Delete all plugin data and deactivate"
+msgstr ""
+
+#: includes/admin/class-tools-page.php:213
+msgid "Deletes everything this plugin has stored on this site: tracking data, cached output, settings and dismissed notices. This is the same data that is removed when you delete the plugin from the Plugins screen."
+msgstr ""
+
+#: includes/admin/class-tools-page.php:216
+msgid "The plugin is deactivated at the same time, because an active plugin recreates its settings on the very next page load. Export your data first: this cannot be undone."
+msgstr ""
+
+#. translators: %s: The word the user has to type to confirm, wrapped in a code tag.
+#: includes/admin/class-tools-page.php:223
+#, php-format
+msgid "Type %s to confirm"
+msgstr ""
+
+#: includes/admin/class-tools-page.php:233
+msgid "Delete all data and deactivate"
+msgstr ""
+
+#: includes/admin/class-tools-page.php:233
+msgid "This permanently deletes all WebberZone Followed Posts data on this site and deactivates the plugin. Continue?"
+msgstr ""
+
+#: includes/admin/class-tools-page.php:300
+msgid "Please upload a valid .json file"
+msgstr ""
+
+#: includes/admin/class-tools-page.php:307
+msgid "Please upload a file to import"
+msgstr ""
+
+#: includes/admin/class-tools-page.php:316
+msgid "The settings file could not be read. Please upload a .json file exported from this plugin."
+msgstr ""
+
+#: includes/admin/class-tools-page.php:381
+msgid "Could not open the output stream to write the export."
+msgstr ""
+
+#: includes/admin/class-tools-page.php:541
+msgctxt "keyword typed to confirm deleting all plugin data"
+msgid "DELETE"
+msgstr ""
+
+#. translators: %s: Number of posts the tracking data was deleted from.
+#: includes/admin/class-tools-page.php:584
+#, php-format
+msgid "Tracking data deleted from %s post."
+msgid_plural "Tracking data deleted from %s posts."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: The word the user has to type to confirm.
+#: includes/admin/class-tools-page.php:597
+#, php-format
+msgid "Nothing was deleted. Type %s in the confirmation box to delete all the plugin data."
+msgstr ""
+
+#: includes/admin/class-tools-page.php:608
+msgid "Nothing was deleted. This plugin is network-activated; network-deactivate it first, then repeat this action from the site Tools page."
+msgstr ""
+
+#. translators: 1: Support link.
+#: includes/admin/class-tools-page.php:707
+#, php-format
+msgid "For more information or how to get support visit the <a href=\"%1$s\">WebberZone support site</a>."
+msgstr ""
+
+#. translators: 1: Forum link.
+#: includes/admin/class-tools-page.php:709
+#, php-format
+msgid "Support queries should be posted in the <a href=\"%1$s\">WordPress.org support forums</a>."
+msgstr ""
+
+#: includes/admin/class-tools-page.php:723
+msgid "This screen provides some tools that help maintain certain features of Followed Posts."
+msgstr ""
+
+#: includes/admin/class-tools-page.php:724
+msgid "Export the tracking data as a .csv file, clear the cache, and import/export the Followed Posts settings."
+msgstr ""
+
+#: includes/admin/class-tools-page.php:725
+msgid "The danger zone deletes the tracking data, or every trace of the plugin on this site. Neither can be undone, so export first."
+msgstr ""
+
+#: includes/admin/sidebar.php:17
+msgid "Support WebberZone Followed Posts"
+msgstr ""
+
 #: includes/admin/sidebar.php:20
 msgid "Quick links"
 msgstr ""
 
 #: includes/admin/sidebar.php:26
 msgid "WebberZone Followed Posts plugin page"
+msgstr ""
+
+#: includes/admin/sidebar.php:29
+msgid "Knowledge Base"
 msgstr ""
 
 #: includes/admin/sidebar.php:32
@@ -652,8 +1037,165 @@ msgstr ""
 msgid "Reviews"
 msgstr ""
 
+#: includes/admin/sidebar.php:41
+msgid "Github repository"
+msgstr ""
+
 #: includes/admin/sidebar.php:44
 msgid "Ajay's blog"
+msgstr ""
+
+#: includes/admin/sidebar.php:52
+msgid "WebberZone plugins"
+msgstr ""
+
+#: includes/admin/sidebar.php:59
+msgid "Better Search"
+msgstr ""
+
+#: includes/admin/sidebar.php:60
+msgid "Snippetz"
+msgstr ""
+
+#: includes/admin/sidebar.php:61
+msgid "Knowledgebase"
+msgstr ""
+
+#: includes/admin/sidebar.php:62
+msgid "Popular Authors"
+msgstr ""
+
+#: includes/admin/sidebar.php:63
+msgid "Auto Close"
+msgstr ""
+
+#: includes/admin/sidebar.php:64
+msgid "Link Warnings"
+msgstr ""
+
+#: includes/admin/sidebar.php:74
+msgid "Follow us"
+msgstr ""
+
+#: includes/class-crp-integration.php:180
+msgid "WFP CRP Integration is enabled but Contextual Related Posts is not active. Please install and activate CRP to use this feature."
+msgstr ""
+
+#: includes/class-crp-integration.php:200
+msgid "CRP Integration"
+msgstr ""
+
+#: includes/class-crp-integration.php:201
+msgid "Configure integration with Contextual Related Posts to feed followed posts data into the related posts system."
+msgstr ""
+
+#: includes/class-crp-integration.php:206
+msgid "Enable CRP Integration"
+msgstr ""
+
+#: includes/class-crp-integration.php:207
+msgid "Feed followed posts data to Contextual Related Posts. This allows CRP to display posts that users actually clicked on from the current post."
+msgstr ""
+
+#: includes/class-crp-integration.php:213
+msgid "Maximum Followed Posts"
+msgstr ""
+
+#: includes/class-crp-integration.php:214
+msgid "Maximum number of followed posts to feed to CRP. Set to 0 for no limit."
+msgstr ""
+
+#. translators: %1$s: Opening a tag, %2$s: Closing a tag
+#: includes/frontend/class-display.php:198
+#, php-format
+msgid "Powered by %1$sWebberZone Followed Posts%2$s"
+msgstr ""
+
+#: includes/frontend/class-display.php:209
+#: includes/frontend/class-display.php:219
+msgid "This is a placeholder for the followed posts block. There are no followed posts to display."
+msgstr ""
+
+#: includes/frontend/class-display.php:460
+msgid " by "
+msgstr ""
+
+#: includes/frontend/class-display.php:613
+msgid "There is no excerpt because this is a protected post."
+msgstr ""
+
+#: includes/frontend/class-rest-api.php:81
+msgid "Sorry, you are not allowed to view this context."
+msgstr ""
+
+#: includes/frontend/class-rest-api.php:99
+msgid "Current post ID."
+msgstr ""
+
+#: includes/frontend/class-rest-api.php:105
+msgid "Referrer URL."
+msgstr ""
+
+#: includes/frontend/class-rest-api.php:111
+msgid "Debug mode."
+msgstr ""
+
+#: includes/frontend/class-rest-api.php:129
+msgid "Post ID to get followed posts for."
+msgstr ""
+
+#: includes/frontend/class-rest-api.php:138
+msgid "Maximum number of items to return."
+msgstr ""
+
+#: includes/frontend/class-rest-api.php:146
+msgid "Scope under which the request is made."
+msgstr ""
+
+#: includes/frontend/class-rest-api.php:202
+msgid "Invalid post ID."
+msgstr ""
+
+#: includes/frontend/class-widget.php:28
+msgid "Display followed posts"
+msgstr ""
+
+#: includes/frontend/class-widget.php:140
+msgid "Title"
+msgstr ""
+
+#: includes/frontend/class-widget.php:145
+#: includes/frontend/blocks/followed-posts/build/index.js:1
+#: includes/frontend/blocks/followed-posts/src/edit.js:136
+msgid "Number of posts"
+msgstr ""
+
+#: includes/frontend/class-widget.php:151
+msgid "Show excerpt?"
+msgstr ""
+
+#: includes/frontend/class-widget.php:157
+msgid "Show author?"
+msgstr ""
+
+#: includes/frontend/class-widget.php:163
+msgid "Show date?"
+msgstr ""
+
+#: includes/frontend/class-widget.php:168
+msgid "Thumbnail options"
+msgstr ""
+
+#: includes/frontend/class-widget.php:170
+msgid "Thumbnails before title"
+msgstr ""
+
+#: includes/frontend/class-widget.php:171
+msgid "Thumbnails after title"
+msgstr ""
+
+#: includes/frontend/class-widget.php:172
+msgid "Thumbnails only"
 msgstr ""
 
 #: includes/frontend/blocks/followed-posts/build/index.js:1
@@ -679,12 +1221,6 @@ msgstr ""
 #: includes/frontend/blocks/followed-posts/build/index.js:1
 #: includes/frontend/blocks/followed-posts/src/edit.js:126
 msgid "Displayed before the list of the posts as a master heading. HTML allowed."
-msgstr ""
-
-#: includes/frontend/class-widget.php:145
-#: includes/frontend/blocks/followed-posts/build/index.js:1
-#: includes/frontend/blocks/followed-posts/src/edit.js:136
-msgid "Number of posts"
 msgstr ""
 
 #: includes/frontend/blocks/followed-posts/build/index.js:1
@@ -787,390 +1323,6 @@ msgstr ""
 msgid "This is a placeholder for the followed posts block. Visit the front end of your site to see the followed posts."
 msgstr ""
 
-#. translators: %1$s: Opening a tag, %2$s: Closing a tag
-#: includes/frontend/class-display.php:198
-#, php-format
-msgid "Powered by %1$sWebberZone Followed Posts%2$s"
-msgstr ""
-
-#: includes/frontend/class-display.php:209
-#: includes/frontend/class-display.php:219
-msgid "This is a placeholder for the followed posts block. There are no followed posts to display."
-msgstr ""
-
-#: includes/frontend/class-display.php:460
-msgid " by "
-msgstr ""
-
-#: includes/frontend/class-widget.php:28
-msgid "Display followed posts"
-msgstr ""
-
-#: includes/frontend/class-widget.php:140
-msgid "Title"
-msgstr ""
-
-#: includes/frontend/class-widget.php:151
-msgid "Show excerpt?"
-msgstr ""
-
-#: includes/frontend/class-widget.php:157
-msgid "Show author?"
-msgstr ""
-
-#: includes/frontend/class-widget.php:163
-msgid "Show date?"
-msgstr ""
-
-#: includes/frontend/class-widget.php:168
-msgid "Thumbnail options"
-msgstr ""
-
-#: includes/frontend/class-widget.php:170
-msgid "Thumbnails before title"
-msgstr ""
-
-#: includes/frontend/class-widget.php:171
-msgid "Thumbnails after title"
-msgstr ""
-
-#: includes/frontend/class-widget.php:172
-msgid "Thumbnails only"
-msgstr ""
-
-#: includes/admin/class-settings.php:1137
-msgctxt "tag delimiter"
-msgid ","
-msgstr ""
-
-#. Plugin URI of the plugin
-#: where-did-they-go-from-here.php
-msgid "https://webberzone.com/plugins/webberzone-followed-posts/"
-msgstr ""
-
-#. Description of the plugin
-#: where-did-they-go-from-here.php
-msgid "Effortlessly showcase the posts that users follow on your WordPress site."
-msgstr ""
-
-#. Author of the plugin
-#: where-did-they-go-from-here.php
-msgid "Ajay D'Souza"
-msgstr ""
-
-#. Author URI of the plugin
-#: where-did-they-go-from-here.php
-msgid "https://webberzone.com"
-msgstr ""
-
-#. translators: 1: Plugin name, 2: Opening anchor tag, 3: Closing anchor tag
-#: includes/admin/class-admin-notices.php:100
-#, php-format
-msgid "%1$s: Caching is disabled. %2$sEnable caching%3$s for better performance."
-msgstr ""
-
-#. translators: 1: Plugin name, 2: Opening anchor tag, 3: Closing anchor tag
-#: includes/admin/class-admin-notices.php:131
-#, php-format
-msgid "%1$s: Tracking is disabled for all users. No tracking data will be collected. %2$sReview tracking settings%3$s."
-msgstr ""
-
-#: includes/admin/class-admin.php:187
-#: includes/admin/class-settings.php:1067
-#: includes/admin/class-tools-page.php:86
-msgid "Clearing cache"
-msgstr ""
-
-#: includes/admin/class-admin.php:213
-msgid "Followed Posts quick links"
-msgstr ""
-
-#: includes/admin/class-admin.php:214
-msgid "Followed Posts admin shortcuts"
-msgstr ""
-
-#: includes/admin/class-admin.php:216
-msgid "Track and display followed posts on your site."
-msgstr ""
-
-#: includes/admin/class-admin.php:217
-msgid "Jump to your most-used tools, manage content faster, and explore more WebberZone plugins."
-msgstr ""
-
-#: includes/admin/class-admin.php:227
-msgid "Tools"
-msgstr ""
-
-#: includes/admin/class-admin.php:233
-msgid "WebberZone Plugins"
-msgstr ""
-
-#: includes/admin/class-admin.php:269
-msgid "Support the development - Send us a donation today."
-msgstr ""
-
-#: includes/admin/class-admin.php:287
-msgid "You do not have permission to clear the cache."
-msgstr ""
-
-#. translators: %d: Number of cache entries deleted.
-#: includes/admin/class-admin.php:298
-#, php-format
-msgid "Cache cleared successfully! %d entries deleted."
-msgstr ""
-
-#: includes/admin/class-dashboard-widgets.php:52
-msgid "WebberZone Followed Posts - Top Tracked"
-msgstr ""
-
-#: includes/admin/class-dashboard-widgets.php:135
-msgid "Number of posts to display:"
-msgstr ""
-
-#: includes/admin/class-settings-wizard.php:145
-msgid "Welcome to WebberZone Followed Posts! Would you like to run the setup wizard to configure the plugin?"
-msgstr ""
-
-#: includes/admin/class-settings-wizard.php:149
-msgid "Run Setup Wizard"
-msgstr ""
-
-#: includes/admin/class-settings-wizard.php:152
-msgid "Dismiss"
-msgstr ""
-
-#: includes/admin/class-settings-wizard.php:203
-msgid "Welcome to WebberZone Followed Posts"
-msgstr ""
-
-#: includes/admin/class-settings-wizard.php:204
-msgid "This wizard will help you configure the essential settings to get followed posts working on your site."
-msgstr ""
-
-#: includes/admin/class-settings-wizard.php:208
-msgid "Tracking"
-msgstr ""
-
-#: includes/admin/class-settings-wizard.php:209
-msgid "Configure how followed posts are tracked and which users should be tracked."
-msgstr ""
-
-#: includes/admin/class-settings-wizard.php:213
-msgid "Display"
-msgstr ""
-
-#: includes/admin/class-settings-wizard.php:214
-msgid "Choose how the followed posts list should look and what information to show."
-msgstr ""
-
-#: includes/admin/class-settings-wizard.php:218
-msgid "Exclusions"
-msgstr ""
-
-#: includes/admin/class-settings-wizard.php:219
-msgid "Exclude specific post types, posts, or categories from the followed posts list."
-msgstr ""
-
-#: includes/admin/class-settings-wizard.php:257
-#: includes/admin/class-settings-wizard.php:259
-msgid "Followed Posts Setup Wizard"
-msgstr ""
-
-#: includes/admin/class-settings-wizard.php:258
-msgid "Setup Wizard"
-msgstr ""
-
-#: includes/admin/class-settings-wizard.php:260
-msgid "Next Step"
-msgstr ""
-
-#: includes/admin/class-settings-wizard.php:261
-msgid "Previous Step"
-msgstr ""
-
-#: includes/admin/class-settings-wizard.php:262
-msgid "Finish Setup"
-msgstr ""
-
-#: includes/admin/class-settings-wizard.php:263
-msgid "Skip Wizard"
-msgstr ""
-
-#. translators: %1$d: current step number, %2$d: total steps
-#: includes/admin/class-settings-wizard.php:265
-#, php-format
-msgid "Step %1$d of %2$d"
-msgstr ""
-
-#: includes/admin/class-settings-wizard.php:266
-msgid "Setup Complete!"
-msgstr ""
-
-#: includes/admin/class-settings-wizard.php:267
-msgid "Your Followed Posts plugin has been configured successfully."
-msgstr ""
-
-#: includes/admin/class-settings-wizard.php:268
-#: includes/admin/class-settings-wizard.php:301
-msgid "Go to Settings"
-msgstr ""
-
-#: includes/admin/class-settings-wizard.php:304
-msgid "Go to Tools"
-msgstr ""
-
-#: includes/admin/class-settings-wizard.php:307
-msgid "View Site"
-msgstr ""
-
-#: includes/admin/class-settings.php:171
-#: includes/admin/class-settings.php:173
-#: includes/admin/class-settings.php:174
-msgid "Start Setup Wizard"
-msgstr ""
-
-#: includes/admin/class-settings.php:427
-msgid "Tracker type"
-msgstr ""
-
-#: includes/admin/class-settings.php:428
-msgid "Choose the method used to track user navigation. REST API is recommended for better performance."
-msgstr ""
-
-#: includes/admin/class-settings.php:432
-msgid "REST API based (recommended)"
-msgstr ""
-
-#: includes/admin/class-settings.php:433
-msgid "Ajax based"
-msgstr ""
-
-#: includes/admin/class-settings.php:438
-msgid "Debug mode"
-msgstr ""
-
-#: includes/admin/class-settings.php:439
-msgid "Enable debug mode to log tracker responses to the browser console."
-msgstr ""
-
-#: includes/admin/class-settings.php:883
-msgid "A clean text-only list style without thumbnails."
-msgstr ""
-
-#: includes/admin/class-settings.php:887
-msgid "Left thumbnails"
-msgstr ""
-
-#: includes/admin/class-settings.php:888
-msgid "Thumbnails displayed on the left with post details on the right."
-msgstr ""
-
-#: includes/admin/class-tools-page.php:60
-msgid "Followed Posts Tools"
-msgstr ""
-
-#: includes/admin/class-tools-page.php:154
-msgid "Export settings"
-msgstr ""
-
-#: includes/admin/class-tools-page.php:170
-msgid "Import settings"
-msgstr ""
-
-#: includes/admin/sidebar.php:29
-msgid "Knowledge Base"
-msgstr ""
-
-#: includes/admin/sidebar.php:41
-msgid "Github repository"
-msgstr ""
-
-#: includes/admin/sidebar.php:52
-msgid "WebberZone plugins"
-msgstr ""
-
-#: includes/admin/class-admin-notices.php:74
-#: includes/admin/sidebar.php:57
-msgid "Contextual Related Posts"
-msgstr ""
-
-#: includes/admin/class-admin-notices.php:75
-#: includes/admin/sidebar.php:58
-msgid "Top 10"
-msgstr ""
-
-#: includes/admin/sidebar.php:59
-msgid "Better Search"
-msgstr ""
-
-#: includes/admin/sidebar.php:60
-msgid "Snippetz"
-msgstr ""
-
-#: includes/admin/sidebar.php:61
-msgid "Knowledgebase"
-msgstr ""
-
-#: includes/admin/sidebar.php:62
-msgid "Popular Authors"
-msgstr ""
-
-#: includes/admin/sidebar.php:63
-msgid "Auto Close"
-msgstr ""
-
-#: includes/class-crp-integration.php:180
-msgid "WFP CRP Integration is enabled but Contextual Related Posts is not active. Please install and activate CRP to use this feature."
-msgstr ""
-
-#: includes/class-crp-integration.php:200
-msgid "CRP Integration"
-msgstr ""
-
-#: includes/class-crp-integration.php:201
-msgid "Configure integration with Contextual Related Posts to feed followed posts data into the related posts system."
-msgstr ""
-
-#: includes/class-crp-integration.php:206
-msgid "Enable CRP Integration"
-msgstr ""
-
-#: includes/class-crp-integration.php:207
-msgid "Feed followed posts data to Contextual Related Posts. This allows CRP to display posts that users actually clicked on from the current post."
-msgstr ""
-
-#: includes/class-crp-integration.php:213
-msgid "Maximum Followed Posts"
-msgstr ""
-
-#: includes/class-crp-integration.php:214
-msgid "Maximum number of followed posts to feed to CRP. Set to 0 for no limit."
-msgstr ""
-
-#: includes/frontend/class-rest-api.php:99
-msgid "Current post ID."
-msgstr ""
-
-#: includes/frontend/class-rest-api.php:105
-msgid "Referrer URL."
-msgstr ""
-
-#: includes/frontend/class-rest-api.php:111
-msgid "Debug mode."
-msgstr ""
-
-#: includes/frontend/class-rest-api.php:129
-msgid "Post ID to get followed posts for."
-msgstr ""
-
-#: includes/frontend/class-rest-api.php:138
-msgid "Maximum number of items to return."
-msgstr ""
-
-#: includes/frontend/class-rest-api.php:202
-msgid "Invalid post ID."
-msgstr ""
-
 #: includes/frontend/blocks/followed-posts/block.json
 msgctxt "block title"
 msgid "WebberZone Followed Posts"
@@ -1194,156 +1346,4 @@ msgstr ""
 #: includes/frontend/blocks/followed-posts/block.json
 msgctxt "block description"
 msgid "Display the Followed Posts"
-msgstr ""
-
-#: includes/admin/class-dashboard-widgets.php:84
-msgid "No tracked posts found yet."
-msgstr ""
-
-#: includes/admin/class-dashboard-widgets.php:91
-msgid "(no title)"
-msgstr ""
-
-#. translators: %d: Number of source posts where this destination is tracked.
-#: includes/admin/class-dashboard-widgets.php:111
-#, php-format
-msgid "%d source post"
-msgid_plural "%d source posts"
-msgstr[0] ""
-msgstr[1] ""
-
-#: includes/admin/sidebar.php:17
-msgid "Support WebberZone Followed Posts"
-msgstr ""
-
-#: includes/admin/sidebar.php:64
-msgid "Link Warnings"
-msgstr ""
-
-#: includes/admin/sidebar.php:74
-msgid "Follow us"
-msgstr ""
-
-#: includes/frontend/class-display.php:613
-msgid "There is no excerpt because this is a protected post."
-msgstr ""
-
-#: includes/frontend/class-rest-api.php:81
-msgid "Sorry, you are not allowed to view this context."
-msgstr ""
-
-#: includes/frontend/class-rest-api.php:146
-msgid "Scope under which the request is made."
-msgstr ""
-
-#. translators: 1: Plugin name, 2: Contextual Related Posts link, 3: Top 10 link, 4: Learn more link.
-#: includes/admin/class-admin-notices.php:72
-#, php-format
-msgid "%1$s has reached its final release and will no longer receive updates. Your site is unaffected, but for actively supported content recommendations, consider %2$s or %3$s. %4$s"
-msgstr ""
-
-#: includes/admin/class-admin-notices.php:76
-msgid "Learn more"
-msgstr ""
-
-#: includes/admin/class-tools-page.php:123
-msgid "Export tracking data"
-msgstr ""
-
-#: includes/admin/class-tools-page.php:126
-msgid "Download the followed posts data for this site as a .csv file. This plugin is retired, so export anything you want to keep before you remove it."
-msgstr ""
-
-#: includes/admin/class-tools-page.php:129
-msgid "One row for every source post and followed post pair, in the order they were tracked. This is the complete data set."
-msgstr ""
-
-#: includes/admin/class-tools-page.php:133
-msgid "Export CSV"
-msgstr ""
-
-#: includes/admin/class-tools-page.php:188
-msgid "Danger zone"
-msgstr ""
-
-#: includes/admin/class-tools-page.php:192
-msgid "Tracking, cache, settings and widget data apply to the current site only. Dismissed admin notices are user-level flags shared across the network."
-msgstr ""
-
-#: includes/admin/class-tools-page.php:196
-#: includes/admin/class-tools-page.php:203
-msgid "Delete tracking data"
-msgstr ""
-
-#: includes/admin/class-tools-page.php:199
-msgid "Deletes every followed posts record and the cached output built from it. Your settings are kept and the plugin carries on tracking from scratch."
-msgstr ""
-
-#: includes/admin/class-tools-page.php:203
-msgid "This permanently deletes all followed posts data on this site. Continue?"
-msgstr ""
-
-#: includes/admin/class-tools-page.php:210
-msgid "Delete all plugin data and deactivate"
-msgstr ""
-
-#: includes/admin/class-tools-page.php:213
-msgid "Deletes everything this plugin has stored on this site: tracking data, cached output, settings and dismissed notices. This is the same data that is removed when you delete the plugin from the Plugins screen."
-msgstr ""
-
-#: includes/admin/class-tools-page.php:216
-msgid "The plugin is deactivated at the same time, because an active plugin recreates its settings on the very next page load. Export your data first: this cannot be undone."
-msgstr ""
-
-#. translators: %s: The word the user has to type to confirm, wrapped in a code tag.
-#: includes/admin/class-tools-page.php:223
-#, php-format
-msgid "Type %s to confirm"
-msgstr ""
-
-#: includes/admin/class-tools-page.php:233
-msgid "Delete all data and deactivate"
-msgstr ""
-
-#: includes/admin/class-tools-page.php:233
-msgid "This permanently deletes all WebberZone Followed Posts data on this site and deactivates the plugin. Continue?"
-msgstr ""
-
-#: includes/admin/class-tools-page.php:316
-msgid "The settings file could not be read. Please upload a .json file exported from this plugin."
-msgstr ""
-
-#: includes/admin/class-tools-page.php:381
-msgid "Could not open the output stream to write the export."
-msgstr ""
-
-#: includes/admin/class-tools-page.php:541
-msgctxt "keyword typed to confirm deleting all plugin data"
-msgid "DELETE"
-msgstr ""
-
-#. translators: %s: Number of posts the tracking data was deleted from.
-#: includes/admin/class-tools-page.php:584
-#, php-format
-msgid "Tracking data deleted from %s post."
-msgid_plural "Tracking data deleted from %s posts."
-msgstr[0] ""
-msgstr[1] ""
-
-#. translators: %s: The word the user has to type to confirm.
-#: includes/admin/class-tools-page.php:597
-#, php-format
-msgid "Nothing was deleted. Type %s in the confirmation box to delete all the plugin data."
-msgstr ""
-
-#: includes/admin/class-tools-page.php:608
-msgid "Nothing was deleted. This plugin is network-activated; network-deactivate it first, then repeat this action from the site Tools page."
-msgstr ""
-
-#: includes/admin/class-tools-page.php:724
-msgid "Export the tracking data as a .csv file, clear the cache, and import/export the Followed Posts settings."
-msgstr ""
-
-#: includes/admin/class-tools-page.php:725
-msgid "The danger zone deletes the tracking data, or every trace of the plugin on this site. Neither can be undone, so export first."
 msgstr ""
