@@ -126,6 +126,14 @@ You can report security bugs through the Patchstack Vulnerability Disclosure Pro
 
 == Changelog ==
 
+= 3.4.5 =
+
+Release date: 4 December 2026
+
+**Fixed**
+
+* Object callbacks no longer trigger PHP 8.6 deprecation notices.
+
 = 3.4.4 =
 
 Release date: 3 November 2026
@@ -187,6 +195,3 @@ This is the final release of WebberZone Followed Posts. It adds the tools to exp
 For the changelog of earlier versions, please refer to the [releases page on GitHub](https://github.com/WebberZone/where-did-they-go-from-here/releases).
 
 == Upgrade Notice ==
-
-= 3.4.4 =
-Security release. Update recommended.

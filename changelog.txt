@@ -1,5 +1,13 @@
 This file holds the older changelog history for the plugin
 
+= 3.4.5 =
+
+Release date: 4 December 2026
+
+**Fixed**
+
+* Object callbacks no longer trigger PHP 8.6 deprecation notices.
+
 = 3.3.0 =
 
 Release date: 9 July 2026
