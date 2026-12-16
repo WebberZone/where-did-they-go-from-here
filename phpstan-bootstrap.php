@@ -28,3 +28,7 @@ if ( ! defined( 'WFP_VERSION' ) ) {
 if ( ! defined( 'WFP_CACHE_TIME' ) ) {
 	define( 'WFP_CACHE_TIME', WEEK_IN_SECONDS );
 }
+
+if ( ! defined( 'COOKIEHASH' ) ) {
+	define( 'COOKIEHASH', 'phpstan' );
+}
