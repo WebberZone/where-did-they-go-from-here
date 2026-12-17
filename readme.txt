@@ -2,7 +2,7 @@
 Tags: followed posts, related posts, where did they go from here
 Contributors: Ajay, webberzone
 Donate link: https://wzn.io/donate-wz
-Stable tag: 3.4.5
+Stable tag: 3.4.6
 Requires at least: 6.6
 Requires PHP: 7.4
 Tested up to: 7.1
@@ -125,6 +125,14 @@ You can report security bugs through the Patchstack Vulnerability Disclosure Pro
 
 
 == Changelog ==
+
+= 3.4.6 =
+
+Release date: 17 December 2026
+
+**Security**
+
+* Fixed a PHP object injection vulnerability in the Top Tracked dashboard widget.
 
 = 3.4.5 =
 
