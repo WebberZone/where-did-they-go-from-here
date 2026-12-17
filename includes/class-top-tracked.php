@@ -30,7 +30,7 @@ class Top_Tracked {
 		$source_posts = get_posts(
 			array(
 				'post_type'              => 'any',
-				'post_status'            => 'any',
+				'post_status'            => 'publish',
 				'posts_per_page'         => -1,
 				'fields'                 => 'ids',
 				'meta_key'               => 'wheredidtheycomefrom', // phpcs:ignore WordPress.DB.SlowDBQuery.slow_db_query_meta_key -- Dashboard-only aggregate query.
@@ -57,12 +57,6 @@ class Top_Tracked {
 			}
 
 			$followed_ids = get_post_meta( $source_post_id, 'wheredidtheycomefrom', true );
-
-			if ( ! is_array( $followed_ids ) && ! is_string( $followed_ids ) ) {
-				continue;
-			}
-
-			$followed_ids = maybe_unserialize( $followed_ids );
 
 			if ( ! is_array( $followed_ids ) ) {
 				continue;
