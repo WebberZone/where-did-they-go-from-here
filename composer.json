@@ -41,7 +41,7 @@
         "build:vendor": "composer install --no-dev --optimize-autoloader --classmap-authoritative",
         "phpstan": "vendor/bin/phpstan analyse --memory-limit=2048M",
         "phpstan-baseline": "vendor/bin/phpstan analyse --memory-limit=2048M --generate-baseline",
-        "test:security": "vendor/bin/phpunit --configuration phpunit/security.xml",
+        "test:security": "vendor/bin/phpunit --no-configuration --bootstrap phpunit/security-bootstrap.php --cache-directory /tmp/wfp-followed-posts-security-cache --test-suffix .php phpunit/security-tests",
         "phpcs": "vendor/bin/phpcs -p -v -s --standard=phpcs.xml.dist $(find . -name '*.php')",
         "phpcbf": "vendor/bin/phpcbf -p -v -s --standard=phpcs.xml.dist $(find . -name '*.php')",
         "phpcompat:setup": [
