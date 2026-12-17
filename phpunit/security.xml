@@ -4,7 +4,7 @@
 	xsi:noNamespaceSchemaLocation="https://schema.phpunit.de/11.0/phpunit.xsd"
 	bootstrap="security-bootstrap.php"
 	colors="true"
-	cacheDirectory="../.phpunit.cache"
+	cacheDirectory="/tmp/wfp-followed-posts-security-cache"
 >
 	<testsuites>
 		<testsuite name="security">
