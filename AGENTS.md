@@ -5,7 +5,6 @@ Guidance for AI coding agents working in this repository.
 ## Response Rules
 
 - Return only the changed function or section, not the full file
-- No explanation unless asked
 - No suggestions outside the scope of what was asked
 - Skip preamble and trailing summaries
 
@@ -26,7 +25,7 @@ Guidance for AI coding agents working in this repository.
 
 ## Plugin Overview
 
-WebberZone Followed Posts (v3.4.3) tracks which posts visitors navigate to from a post and displays them as "followed posts." A client-side AJAX/REST beacon resolves the referrer URL to a post ID, stored in `wheredidtheycomefrom` post meta. Namespace: `WebberZone\WFP`. Constants: `WFP_VERSION`, `WHEREGO_PLUGIN_FILE`, `WHEREGO_PLUGIN_DIR`, `WHEREGO_PLUGIN_URL`, `WFP_CACHE_TIME`. Settings option key: `wherego_settings`. Text domain: `where-did-they-go-from-here`. Requires WordPress 6.6+, PHP 7.4+. No Freemius.
+WebberZone Followed Posts tracks which posts visitors navigate to from a post and displays them as "followed posts." A client-side AJAX/REST beacon resolves the referrer URL to a post ID, stored in `wheredidtheycomefrom` post meta. Namespace: `WebberZone\WFP`. Constants: `WFP_VERSION`, `WHEREGO_PLUGIN_FILE`, `WHEREGO_PLUGIN_DIR`, `WHEREGO_PLUGIN_URL`, `WFP_CACHE_TIME`. Settings option key: `wherego_settings`. Text domain: `where-did-they-go-from-here`. Requires WordPress 6.6+, PHP 7.4+. No Freemius.
 
 ## Commands
 
