@@ -11,6 +11,7 @@
 
 namespace WebberZone\WFP;
 
+use WebberZone\WFP\Util\Data;
 use WebberZone\WFP\Util\Hook_Registry;
 
 // If this file is called directly, abort.
@@ -97,10 +98,7 @@ class CRP_Integration {
 		}
 
 		// Get followed posts for the source post.
-		$followed_posts = get_post_meta( $source_post->ID, 'wheredidtheycomefrom', true );
-
-		// Parse and validate followed posts.
-		$followed_posts = ! empty( $followed_posts ) ? wp_parse_id_list( $followed_posts ) : array();
+		$followed_posts = Data::get_followed_ids( $source_post->ID );
 
 		if ( empty( $followed_posts ) ) {
 			return $args;

@@ -7,6 +7,8 @@
 
 namespace WebberZone\WFP;
 
+use WebberZone\WFP\Util\Data;
+
 if ( ! defined( 'WPINC' ) ) {
 	die;
 }
@@ -56,13 +58,7 @@ class Top_Tracked {
 				continue;
 			}
 
-			$followed_ids = get_post_meta( $source_post_id, 'wheredidtheycomefrom', true );
-
-			if ( ! is_array( $followed_ids ) ) {
-				continue;
-			}
-
-			$followed_ids = wp_parse_id_list( $followed_ids );
+			$followed_ids = Data::get_followed_ids( $source_post_id );
 
 			foreach ( $followed_ids as $followed_id ) {
 				if ( ! isset( $post_counts[ $followed_id ] ) ) {

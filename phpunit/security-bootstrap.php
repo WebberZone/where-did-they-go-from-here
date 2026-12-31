@@ -50,4 +50,5 @@ function apply_filters( $hook, $value ) {
 	return $value;
 }
 
+require dirname( __DIR__ ) . '/includes/util/class-data.php';
 require dirname( __DIR__ ) . '/includes/class-top-tracked.php';

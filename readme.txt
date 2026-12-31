@@ -126,6 +126,16 @@ You can report security bugs through the Patchstack Vulnerability Disclosure Pro
 
 == Changelog ==
 
+= 3.4.7 =
+
+**Security**
+
+* Hardened followed-post metadata validation and admin display.
+
+**Fixed**
+
+* Settings links now open the requested tab.
+
 = 3.4.6 =
 
 Release date: 17 December 2026
@@ -203,3 +213,6 @@ This is the final release of WebberZone Followed Posts. It adds the tools to exp
 For the changelog of earlier versions, please refer to the [releases page on GitHub](https://github.com/WebberZone/where-did-they-go-from-here/releases).
 
 == Upgrade Notice ==
+
+= 3.4.7 =
+Security release. Hardens followed-post metadata and prevents malformed values from breaking the editor. Update recommended.

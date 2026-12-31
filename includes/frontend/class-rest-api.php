@@ -9,6 +9,7 @@
 
 namespace WebberZone\WFP\Frontend;
 
+use WebberZone\WFP\Util\Data;
 use WebberZone\WFP\Tracker;
 
 if ( ! defined( 'WPINC' ) ) {
@@ -204,8 +205,7 @@ class REST_API extends \WP_REST_Controller {
 			);
 		}
 
-		$followed_posts = get_post_meta( $post_id, 'wheredidtheycomefrom', true );
-		$followed_ids   = wp_parse_id_list( $followed_posts );
+		$followed_ids = Data::get_followed_ids( $post_id );
 
 		if ( empty( $followed_ids ) ) {
 			return rest_ensure_response(

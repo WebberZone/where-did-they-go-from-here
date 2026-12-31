@@ -12,6 +12,7 @@
 
 namespace WebberZone\WFP\Admin;
 
+use WebberZone\WFP\Util\Data;
 use WebberZone\WFP\Util\Cache;
 use WebberZone\WFP\Util\Hook_Registry;
 
@@ -100,7 +101,7 @@ class Metabox {
 		// Add an nonce field so we can check for it later.
 		wp_nonce_field( 'wherego_meta_box', 'wherego_meta_box_nonce' );
 
-		$results = get_post_meta( $post->ID, 'wheredidtheycomefrom', true );
+		$results = Data::get_followed_ids( $post->ID );
 		$value   = ( $results ) ? implode( ',', $results ) : '';
 
 		?>
@@ -118,7 +119,7 @@ class Metabox {
 				$title = get_the_title( $result );
 				?>
 				<li>
-					<a href="<?php echo esc_attr( get_permalink( $result ) ); ?>" target="_blank" title="<?php echo esc_attr( $title ); ?>" class="wherego_title"><?php echo esc_attr( $title ); ?></a>
+					<a href="<?php echo esc_url( get_permalink( $result ) ); ?>" target="_blank" title="<?php echo esc_attr( $title ); ?>" class="wherego_title"><?php echo esc_html( $title ); ?></a>
 				</li>
 				<?php
 			}

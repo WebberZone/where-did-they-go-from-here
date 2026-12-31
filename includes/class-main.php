@@ -7,6 +7,7 @@
 
 namespace WebberZone\WFP;
 
+use WebberZone\WFP\Util\Data;
 use WebberZone\WFP\Admin\Admin;
 use WebberZone\WFP\Frontend\Blocks\Blocks;
 use WebberZone\WFP\Frontend\Language_Handler;
@@ -152,6 +153,7 @@ class Main {
 
 		// Initialize admin on init action to ensure translations are loaded.
 		Hook_Registry::add_action( 'init', array( $this, 'init_admin' ) );
+		Hook_Registry::add_filter( 'is_protected_meta', array( Data::class, 'protect_tracking_meta' ), 10, 3 );
 	}
 
 	/**

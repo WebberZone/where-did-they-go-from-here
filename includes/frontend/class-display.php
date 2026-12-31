@@ -7,6 +7,7 @@
 
 namespace WebberZone\WFP\Frontend;
 
+use WebberZone\WFP\Util\Data;
 use WebberZone\WFP\Util\Cache;
 use WebberZone\WFP\Util\Helpers;
 
@@ -92,10 +93,7 @@ class Display {
 		}
 
 		// Extract posts list from the meta field.
-		$results = get_post_meta( $post->ID, 'wheredidtheycomefrom', true );
-		if ( ! is_array( $results ) ) {
-			$results = array();
-		}
+		$results = Data::get_followed_ids( $post->ID );
 
 		// Delete excluded post IDs.
 		if ( ! empty( $results ) ) {

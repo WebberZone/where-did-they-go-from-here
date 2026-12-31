@@ -7,6 +7,7 @@
 
 namespace WebberZone\WFP;
 
+use WebberZone\WFP\Util\Data;
 use WebberZone\WFP\Util\Cache;
 use WebberZone\WFP\Util\Hook_Registry;
 
@@ -89,12 +90,10 @@ class Tracker {
 			if ( ! empty( $post_id_came_from ) && (int) $id !== (int) $post_id_came_from ) {
 				// Note: This is a read-modify-write without locking. On high-traffic posts,
 				// concurrent requests may overwrite each other's data (last writer wins).
-				$linkpostids = get_post_meta( $post_id_came_from, 'wheredidtheycomefrom', true );
+				$linkpostids = Data::get_followed_ids( $post_id_came_from );
 
-				if ( is_array( $linkpostids ) && ! in_array( $id, $linkpostids, true ) ) {
-					array_unshift( $linkpostids, $id );
-				} elseif ( '' === $linkpostids || ! is_array( $linkpostids ) ) {
-					$linkpostids = array( $id );
+				if ( ! in_array( (int) $id, $linkpostids, true ) ) {
+					array_unshift( $linkpostids, (int) $id );
 				}
 
 				// Make sure we only keep max_links number of links.
