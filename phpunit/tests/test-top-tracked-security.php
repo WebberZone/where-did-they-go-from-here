@@ -28,7 +28,7 @@ class Test_Top_Tracked_Security_Integration extends WP_UnitTestCase {
 	public function test_array_metadata_still_ranks_tracked_posts(): void {
 		$destination_post_id = self::factory()->post->create();
 		$source_post_id      = self::factory()->post->create();
-		add_post_meta( $source_post_id, 'wheredidtheycomefrom', array( (string) $destination_post_id ) );
+		add_post_meta( $source_post_id, 'wheredidtheycomefrom', array( (string) $destination_post_id, (string) $destination_post_id, array( 'invalid' ), 'not-an-id', 0 ) );
 
 		$this->assertSame(
 			array(

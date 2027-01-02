@@ -10,6 +10,7 @@
 
 namespace WebberZone\WFP\Admin;
 
+use WebberZone\WFP\Util\Data;
 use WebberZone\WFP\Util\Hook_Registry;
 
 if ( ! defined( 'WPINC' ) ) {
@@ -62,7 +63,7 @@ class Columns {
 	public static function wherego_value( $column_name, $id ) {
 		if ( ( 'wherego' === $column_name ) && \wherego_get_option( 'wg_in_admin' ) ) {
 
-			$fp_ids = get_post_meta( $id, 'wheredidtheycomefrom', true );
+			$fp_ids = Data::get_followed_ids( $id );
 
 			$output = '';
 

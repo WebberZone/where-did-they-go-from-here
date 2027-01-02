@@ -83,6 +83,52 @@ class Data {
 	}
 
 	/**
+	 * Protect the internal tracking meta key from generic custom-field edits.
+	 *
+	 * @since 3.4.7
+	 * @param bool   $is_protected Whether the metadata is protected.
+	 * @param string $meta_key     Metadata key.
+	 * @param string $meta_type    Metadata type.
+	 * @return bool Whether the metadata is protected.
+	 */
+	public static function protect_tracking_meta( $is_protected, $meta_key, $meta_type ) {
+		return $is_protected || ( 'post' === $meta_type && 0 === strcasecmp( $meta_key, self::TRACKING_META_KEY ) );
+	}
+
+	/**
+	 * Normalize stored tracking data to a flat, ordered list of positive post IDs.
+	 *
+	 * @since 3.4.7
+	 * @param mixed $value Stored metadata.
+	 * @return int[] Valid post IDs.
+	 */
+	public static function normalize_followed_ids( $value ): array {
+		if ( ! is_array( $value ) ) {
+			return array();
+		}
+
+		$ids = array();
+		foreach ( $value as $id ) {
+			if ( ( is_int( $id ) || is_string( $id ) ) && ctype_digit( trim( (string) $id, " \t\n\r\0\x0B" ) ) && (int) $id > 0 ) {
+				$ids[] = (int) $id;
+			}
+		}
+
+		return array_values( array_unique( $ids ) );
+	}
+
+	/**
+	 * Retrieve valid tracked post IDs using the same normalization everywhere.
+	 *
+	 * @since 3.4.7
+	 * @param int $post_id Source post ID.
+	 * @return int[] Valid post IDs.
+	 */
+	public static function get_followed_ids( $post_id ): array {
+		return self::normalize_followed_ids( get_post_meta( $post_id, self::TRACKING_META_KEY, true ) );
+	}
+
+	/**
 	 * Count the posts that hold tracking data.
 	 *
 	 * @since 3.4.0
@@ -160,11 +206,7 @@ class Data {
 
 			$followed_ids = maybe_unserialize( $result->meta_value );
 
-			if ( ! is_array( $followed_ids ) ) {
-				continue;
-			}
-
-			$followed_ids = array_values( array_filter( wp_parse_id_list( $followed_ids ) ) );
+			$followed_ids = self::normalize_followed_ids( $followed_ids );
 
 			if ( empty( $followed_ids ) ) {
 				continue;

@@ -34,7 +34,7 @@ class TestTopTrackedSecurity extends TestCase {
 	public function test_array_metadata_still_ranks_tracked_posts(): void {
 		$destination_post_id = $this->add_post( 'publish' );
 		$source_post_id      = $this->add_post( 'publish' );
-		$this->add_meta( $source_post_id, array( (string) $destination_post_id ) );
+		$this->add_meta( $source_post_id, array( (string) $destination_post_id, $destination_post_id, array( 'invalid' ), 'not-an-id', 0 ) );
 
 		$this->assertSame(
 			array(
