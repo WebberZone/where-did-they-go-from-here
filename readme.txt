@@ -2,7 +2,7 @@
 Tags: followed posts, related posts, where did they go from here
 Contributors: Ajay, webberzone
 Donate link: https://wzn.io/donate-wz
-Stable tag: 3.4.6
+Stable tag: 3.4.7
 Requires at least: 6.6
 Requires PHP: 7.4
 Tested up to: 7.1
@@ -128,12 +128,15 @@ You can report security bugs through the Patchstack Vulnerability Disclosure Pro
 
 = 3.4.7 =
 
+Release date: 2 January 2027
+
 **Security**
 
-* Hardened followed-post metadata validation and admin display.
+* Hardened validation of stored followed-post data and protected internal tracking metadata.
 
 **Fixed**
 
+* Malformed tracking data could break the post editor and admin lists.
 * Settings links now open the requested tab.
 
 = 3.4.6 =
